@@ -1,0 +1,9 @@
+<section id="join">
+        <h2>Join Our Discord Community</h2>
+        <p>Ready to game with us? It's easy to join! Click the link below to connect with us on Discord:</p>
+        <a href="https://discord.gg/nw2tvpAK" class="join-button">Join Our Discord</a> </section>
+
+<section id="join">
+        <h2>Join Our Whatsapp Community</h2>
+        <p>Ready to game with us? It's easy to join! Click the link below to connect with us on Whatsapp Channel:</p>
+        <a href="https://whatsapp.com/channel/0029VaEp6vAGk1FnOkxfPc0k" class="join-button">Join Our Whatsapp Channel</a> </section>
